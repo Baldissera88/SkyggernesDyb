@@ -29,6 +29,12 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           TAG: ${{ github.event_name == 'workflow_dispatch' && format('v{0}', inputs.version) || github.ref_name }}
         run: |
-          gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --target main \
-            --title "Shadow Depths ${TAG#v}" --notes-file notes.md \
-            "ShadowDepths-${TAG#v}.apk" SHA256SUMS
+          files=("ShadowDepths-${TAG#v}.apk" SHA256SUMS)
+          if gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            # A release made by hand on the website: add the files and make it the latest full release.
+            gh release upload "$TAG" "${files[@]}" --repo "$GITHUB_REPOSITORY" --clobber
+            gh release edit "$TAG" --repo "$GITHUB_REPOSITORY" --prerelease=false --latest
+          else
+            gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --target main \
+              --title "Shadow Depths ${TAG#v}" --notes-file notes.md "${files[@]}"
+          fi
