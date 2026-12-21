@@ -1,7 +1,14 @@
 name: Release
 
-# A tag v* publishes the APK and SHA256SUMS kept for that version on the "apk" branch.
+# Publishes the APK and SHA256SUMS kept for a version on the "apk" branch, as a release with the tag v<version>.
+# Start it from the Actions tab (Release > Run workflow), or by pushing a tag v*.
 on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Version to publish, as in the APK's file name
+        default: 1.0.0
+        required: true
   push:
     tags: ['v*']
 
@@ -20,8 +27,8 @@ jobs:
       - name: Publish the release
         env:
           GH_TOKEN: ${{ github.token }}
-          TAG: ${{ github.ref_name }}
+          TAG: ${{ github.event_name == 'workflow_dispatch' && format('v{0}', inputs.version) || github.ref_name }}
         run: |
-          gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --verify-tag \
+          gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --target main \
             --title "Shadow Depths ${TAG#v}" --notes-file notes.md \
             "ShadowDepths-${TAG#v}.apk" SHA256SUMS
