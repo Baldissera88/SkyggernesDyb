@@ -1,0 +1,27 @@
+name: Release
+
+# A tag v* publishes the APK and SHA256SUMS kept for that version on the "apk" branch.
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: apk
+      - name: Check the checksum
+        run: sha256sum -c SHA256SUMS
+      - name: Publish the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --verify-tag \
+            --title "Shadow Depths ${TAG#v}" --notes-file notes.md \
+            "ShadowDepths-${TAG#v}.apk" SHA256SUMS
