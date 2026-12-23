@@ -130,7 +130,8 @@ You need Android 8.0 or later. A phone from the last few years runs the game smo
 Almost everything you see has been rebuilt. See the [CHANGELOG](CHANGELOG.md) for the full list.
 
 - **New heroes:** natural bodies, faces and hands, and clothes and armour that fit each class.
-- **New monsters and bosses:** real skeletons, bandits in rags, a new wolf, ghosts and trolls, a winged Demon Lord and a new Skeleton King and Shadow King.
+- **New monsters and bosses:** real skeletons, bandits in rags, three kinds of goblin, dried-out mummies, a new wolf, ghosts and trolls, a winged Demon Lord and a new Skeleton King and Shadow King.
+- **Living faces:** heroes, townsfolk and bandits blink, look around and react in a fight (medium and high graphics).
 - **A living village:** seven townsfolk dressed for their trade, houses with real walls, a proper campfire, signs, pennants and lanterns.
 - **Richer dungeons:** paved floors, columns, altars, hanging lights, and vaults and arenas you know at first sight.
 - **Better light and nature:** shade you can see into, trees with depth, denser meadows and living water.
