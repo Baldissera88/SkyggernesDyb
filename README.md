@@ -71,7 +71,7 @@ Everything is real 3D: houses, trees, armour, weapons, spells and light. In the 
     <td align="center">The lake</td>
   </tr>
   <tr>
-    <td><img src="docs/images/3d-desert.jpg" alt="A mummy and giant scorpions in front of a desert ruin"></td>
+    <td><img src="docs/images/3d-desert.jpg" alt="A mummy, a giant scorpion and a djinn attack the hero below a red cliff"></td>
     <td><img src="docs/images/3d-hell.jpg" alt="A sorceress casting a ring of fire in hell"></td>
   </tr>
   <tr>
