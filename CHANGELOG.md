@@ -1,5 +1,23 @@
 # Changelog
 
+## 1.1.1 – 2026-12-23
+
+### Fixes
+- A new hero could start in the old flat view from above while the 3D world was still loading, although the settings said 3D. A loading screen now shows how far it has come, and nothing can attack you meanwhile.
+- If 3D stops or gets stuck, the game tries once more with lighter graphics. If that fails too, the settings give the reason and a "Try 3D again" button.
+- Phones that cannot start 3D at all now say so.
+
+### Graphics
+- Softer faces without dark triangles beside the nose, with eyebrows and cleaner beards. New portraits in the menus.
+- Trolls and brutes are rebuilt as two different creatures.
+- The Sand Pharaoh has a golden death mask, real hands and worn linen.
+- The three kinds of goblin have their own colours, so you can tell them apart from above.
+
+### Movement
+- Goblins run at full speed instead of taking quick walking steps.
+- Fallen goblins, brutes and trolls lie naturally.
+- Bandits on guard keep moving instead of holding one pose.
+
 ## 1.1.0 – 2026-12-23
 
 Almost all of the graphics are rebuilt. Your heroes and their progress are kept.

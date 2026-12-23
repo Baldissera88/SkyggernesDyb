@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img alt="Version 1.1.0" src="https://img.shields.io/badge/version-1.1.0-b8862f">
+  <img alt="Version 1.1.1" src="https://img.shields.io/badge/version-1.1.1-b8862f">
   <img alt="Android 8.0 or later" src="https://img.shields.io/badge/Android-8.0%2B-3ddc84">
   <img alt="Works offline" src="https://img.shields.io/badge/internet-not%20needed-0f7b0f">
   <img alt="No ads, no in-app purchases" src="https://img.shields.io/badge/ads-none-0f7b0f">
@@ -115,7 +115,7 @@ The game's own camera looks down on your hero.
 
 ## Install
 
-1. On your Android phone, open the [latest release](../../releases/latest) and download **ShadowDepths-1.1.0.apk**.
+1. On your Android phone, open the [latest release](../../releases/latest) and download **ShadowDepths-1.1.1.apk**.
 2. Open the file. If Android asks, allow your browser or file manager to install unknown apps.
 3. Start **Shadow Depths** from your home screen.
 
@@ -125,7 +125,15 @@ You need Android 8.0 or later. A phone from the last few years runs the game smo
 
 **Check the download (optional):** the release also has a `SHA256SUMS` file with the checksum of the APK.
 
-## What's new in 1.1.0
+## What's new in 1.1.1
+
+- **Fixed:** a new hero could start in the old flat view from above, although the settings said 3D. You now see a loading screen until the 3D world is ready.
+- If 3D cannot start, the game tries again with lighter graphics, and the settings tell you why.
+- **Softer faces** with eyebrows and cleaner beards, and new portraits in the menus.
+- **Rebuilt** trolls, brutes and Sand Pharaoh, and goblins you can tell apart from above.
+- **Better movement:** goblins run, fallen enemies lie naturally and bandits keep moving on guard.
+
+### New in 1.1.0
 
 Almost everything you see has been rebuilt. See the [CHANGELOG](CHANGELOG.md) for the full list.
 
