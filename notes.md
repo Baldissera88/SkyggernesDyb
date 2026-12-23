@@ -7,7 +7,7 @@
 
 ### What's new
 - New heroes with natural bodies and faces, and clothes and armour cut for each class.
-- New monsters and bosses, among them real skeletons, bandits, trolls and a winged Demon Lord.
+- New monsters and bosses, among them real skeletons, bandits, goblins, mummies, trolls and a winged Demon Lord.
 - A living village with seven townsfolk, houses with real walls and a proper campfire.
 - Richer dungeons, better light, new trees and a new sky.
 - New spell effects, and you can see your enemies through them.
