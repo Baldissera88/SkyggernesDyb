@@ -1,6 +1,6 @@
 # Third-party parts
 
-Shadow Depths uses the following free parts. Everything not listed here, such as the characters' bodies and faces, the armour, the weapons, the houses, the trees, the spell effects, the item icons and the music and sounds, is made for the game.
+Shadow Depths uses the following free parts. Everything not listed here, such as the clothes and armour, most of the monsters, the weapons, the houses, the trees, the spell effects, the item icons and the music and sounds, is made for the game.
 
 ## Textures: Poly Haven (CC0)
 
@@ -36,6 +36,13 @@ Models from the KayKit packs by [Kay Lousberg](https://kaylousberg.com), release
 - KayKit Character Pack: Skeletons
 - KayKit Dungeon Remastered
 - KayKit Medieval Hexagon Pack
+
+## Bodies, faces and hair: MakeHuman (CC0)
+
+The heroes, the townsfolk and the bandits are shaped from the base mesh, shape targets, skins and hair of [MakeHuman](https://github.com/makehumancommunity/makehuman), released under CC0 1.0. They are reshaped and reduced for the game, and their clothes are our own.
+
+- Base mesh, targets, skins and eyes: Data Collection AB, Joel Palmius, Jonas Hauquier
+- Hair: Data Collection AB, Margaret Toigo, Elvaerwyn, culturalibre, RehmanPolanski and others of the MakeHuman community
 
 ## Software
 

@@ -1,5 +1,42 @@
 # Changelog
 
+## 1.1.0 – 2026-12-23
+
+Almost all of the graphics are rebuilt. Your heroes and their progress are kept.
+
+### Heroes
+- New bodies, faces, hands and hair for all four classes, each as a man and a woman.
+- New clothes and armour, cut for each class. Every worn piece shows, from cloth to gilded plate.
+- New weapon models in four grades, and new portraits in the menus.
+
+### Monsters and bosses
+- Skeletons with real bones, three kinds. They fall apart when they die.
+- New bandits, goblins, imps, cultists, wolves, ghosts, brutes and trolls. Spiders and slimes are reworked.
+- New Demon Lord, Shadow King and Skeleton King, and a new robe for the Sand Pharaoh.
+- Champions are easier to tell apart by colour.
+- The camera steps back in boss fights, so tall bosses fit on the screen.
+
+### The world
+- The village has seven different townsfolk, a well, trade signs, pennants, lanterns and chimney smoke.
+- House walls are drawn again. They were missing in 1.0.0.
+- New fire for campfires, torches, braziers and candles.
+- Dungeons have paved floors, columns, altars, banners and hanging lights. Vaults, arenas, traps and cursed chests each have their own look.
+- Denser meadows, new palms and trees, ripples and foam on the lakes, and a new sky and tree line.
+- Daylight with softer shade, and nights and rain you can see in.
+
+### Spells
+- Each element has its own mark and colours: fire, frost, storm, holy, arcane and shadow.
+- Enemies stay visible inside large spells.
+
+### Fixes
+- No more dotted pattern when a tree or wall stands in front of the hero.
+- No more stray specks around spell effects.
+
+### Speed
+- Starts faster on the low graphics setting in our tests.
+- Changing gear is spread over several frames, so the game keeps moving.
+- Fewer triangles to draw for most monsters.
+
 ## 1.0.0 – 2026-12-21
 
 The first public release.

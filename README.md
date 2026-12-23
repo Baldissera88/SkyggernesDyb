@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img alt="Version 1.0.0" src="https://img.shields.io/badge/version-1.0.0-b8862f">
+  <img alt="Version 1.1.0" src="https://img.shields.io/badge/version-1.1.0-b8862f">
   <img alt="Android 8.0 or later" src="https://img.shields.io/badge/Android-8.0%2B-3ddc84">
   <img alt="Works offline" src="https://img.shields.io/badge/internet-not%20needed-0f7b0f">
   <img alt="No ads, no in-app purchases" src="https://img.shields.io/badge/ads-none-0f7b0f">
@@ -18,7 +18,7 @@
   <a href="../../releases/latest"><b>⬇ Download the latest APK</b></a>
 </p>
 
-![The village in 3D: thatched houses, a market stall and the hero on the cobbled street](docs/images/3d-village.jpg)
+![The village in 3D: the hero by the campfire with townsfolk, pennants and tiled houses around the square](docs/images/3d-village.jpg)
 
 Shadow Depths (*Skyggernes Dyb* in Danish) is a top-down action RPG in the spirit of the classic dungeon crawlers. It runs completely on your phone: no account, no internet, no ads and no in-app purchases.
 
@@ -28,7 +28,7 @@ Shadow Depths (*Skyggernes Dyb* in Danish) is a top-down action RPG in the spiri
 - **Grow your hero:** every class has its own skill tree with active skills and passive bonuses. Put four skills on your action bar.
 - **Find loot:** gear comes as Normal, Magic, Rare, Epic, Legendary or Mythic. What you put on shows on your hero, in the game and in the paper doll.
 - **Explore a big world:** a village, forests and lakes, bandit camps, crypts, caves, a desert with oases, and hell. Day turns to night, and it rains now and then.
-- **Fight bosses:** the Skeleton King, the Sand Pharaoh, the Demon Lord and named champions.
+- **Fight bosses:** the Skeleton King, the Sand Pharaoh, the Demon Lord, the Shadow King and named champions.
 - **Visit the village:** trade at the merchant, upgrade gear at the smith, take quests from the elder and keep spare items in your stash.
 - **Watch out for traps, cursed chests and arenas** deep in the dungeons.
 - **Play it your way:** a brightness slider, three graphics quality levels, and controls in portrait or landscape.
@@ -39,7 +39,7 @@ Everything is real 3D: houses, trees, armour, weapons, spells and light. In the 
 
 <table>
   <tr>
-    <td><img src="docs/images/3d-knight.jpg" alt="A knight casting Holy Shield in a crypt, with a golden rune circle on the floor"></td>
+    <td><img src="docs/images/3d-knight.jpg" alt="A knight in a golden rune circle, surrounded by skeletons and a ghost"></td>
     <td><img src="docs/images/3d-barbarian.jpg" alt="A barbarian roaring among skeletons in a cave"></td>
   </tr>
   <tr>
@@ -47,75 +47,75 @@ Everything is real 3D: houses, trees, armour, weapons, spells and light. In the 
     <td align="center">Barbarian: War Cry</td>
   </tr>
   <tr>
-    <td><img src="docs/images/3d-crypt.jpg" alt="Fighting ghosts and skeletons in a torch-lit crypt"></td>
-    <td><img src="docs/images/3d-demon-lord.jpg" alt="The Demon Lord in a hell arena with glowing lava cracks"></td>
+    <td><img src="docs/images/3d-crypt.jpg" alt="The crypt hall with columns, banners and skeletons"></td>
+    <td><img src="docs/images/3d-demon-lord.jpg" alt="The winged Demon Lord on cracked lava ground"></td>
   </tr>
   <tr>
     <td align="center">The crypt</td>
     <td align="center">The Demon Lord</td>
   </tr>
   <tr>
-    <td><img src="docs/images/3d-forest.jpg" alt="Wolves in the forest outside the village palisade"></td>
-    <td><img src="docs/images/3d-village-night.jpg" alt="The village at night with lit windows and a street lamp"></td>
+    <td><img src="docs/images/3d-forest.jpg" alt="Bandits attack at the edge of the forest"></td>
+    <td><img src="docs/images/3d-bandit-camp.jpg" alt="A bandit camp behind a palisade, with a watchtower"></td>
   </tr>
   <tr>
-    <td align="center">The forest</td>
+    <td align="center">Bandits in the forest</td>
+    <td align="center">A bandit camp</td>
+  </tr>
+  <tr>
+    <td><img src="docs/images/3d-village-night.jpg" alt="The village at night with a campfire and lit windows"></td>
+    <td><img src="docs/images/3d-lake.jpg" alt="A wooden bridge over a forest lake, with a boss waiting at the end"></td>
+  </tr>
+  <tr>
     <td align="center">The village at night</td>
-  </tr>
-  <tr>
-    <td><img src="docs/images/3d-lake.jpg" alt="A wooden bridge over a forest lake, with a boss waiting on it"></td>
-    <td><img src="docs/images/3d-desert.jpg" alt="Sand dunes, a rock arch and cacti in the desert"></td>
-  </tr>
-  <tr>
     <td align="center">The lake</td>
+  </tr>
+  <tr>
+    <td><img src="docs/images/3d-desert.jpg" alt="A mummy and giant scorpions in front of a desert ruin"></td>
+    <td><img src="docs/images/3d-hell.jpg" alt="A sorceress casting a ring of fire in hell"></td>
+  </tr>
+  <tr>
     <td align="center">The desert</td>
-  </tr>
-  <tr>
-    <td colspan="2"><img src="docs/images/3d-hell.jpg" alt="A burst of holy light against demons in hell"></td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">Hell</td>
+    <td align="center">Hell</td>
   </tr>
 </table>
 
-## On your phone
+## The heroes
+
+Four classes, each as a man or a woman. What you find and put on shows on your hero.
+
+![Portraits of the knight, barbarian, assassin and sorceress, men above and women below](docs/images/heroes.jpg)
+
+## As you play it
+
+The game's own camera looks down on your hero.
 
 <table>
   <tr>
-    <td><img src="docs/images/hud.jpg" alt="The game screen with health and mana orbs, the map and the skill buttons"></td>
-    <td><img src="docs/images/hero.jpg" alt="The hero screen with worn gear and the bag"></td>
+    <td><img src="docs/images/village.jpg" alt="The village square seen from above"></td>
+    <td><img src="docs/images/bandits.jpg" alt="A knight fighting bandits in a meadow"></td>
+    <td><img src="docs/images/crypt.jpg" alt="A shield charge into skeletons in a lit crypt"></td>
+  </tr>
+  <tr>
+    <td align="center">The village</td>
+    <td align="center">Bandits</td>
+    <td align="center">The crypt</td>
+  </tr>
+  <tr>
+    <td><img src="docs/images/camp.jpg" alt="The bandit chief at his campfire"></td>
+    <td><img src="docs/images/demon-lord.jpg" alt="The Demon Lord fight from the game camera"></td>
     <td><img src="docs/images/skills.jpg" alt="The Knight's skill tree"></td>
   </tr>
   <tr>
-    <td align="center">Playing in the village</td>
-    <td align="center">Your hero and gear</td>
+    <td align="center">The bandit chief</td>
+    <td align="center">The Demon Lord</td>
     <td align="center">Skill tree</td>
-  </tr>
-  <tr>
-    <td><img src="docs/images/village-night.jpg" alt="The village at night with lit windows and lamps"></td>
-    <td><img src="docs/images/lake.jpg" alt="A bridge over a forest lake"></td>
-    <td><img src="docs/images/desert.jpg" alt="A sandstorm in the desert"></td>
-  </tr>
-  <tr>
-    <td align="center">Village at night</td>
-    <td align="center">Forest lake</td>
-    <td align="center">Desert</td>
-  </tr>
-  <tr>
-    <td><img src="docs/images/crypt.jpg" alt="The Skeleton King in the crypt"></td>
-    <td><img src="docs/images/hell.jpg" alt="Fighting in hell"></td>
-    <td><img src="docs/images/new-hero.jpg" alt="Choosing class, gender and name for a new hero"></td>
-  </tr>
-  <tr>
-    <td align="center">The crypt</td>
-    <td align="center">Hell</td>
-    <td align="center">A new hero</td>
   </tr>
 </table>
 
 ## Install
 
-1. On your Android phone, open the [latest release](../../releases/latest) and download **ShadowDepths-1.0.0.apk**.
+1. On your Android phone, open the [latest release](../../releases/latest) and download **ShadowDepths-1.1.0.apk**.
 2. Open the file. If Android asks, allow your browser or file manager to install unknown apps.
 3. Start **Shadow Depths** from your home screen.
 
@@ -125,16 +125,18 @@ You need Android 8.0 or later. A phone from the last few years runs the game smo
 
 **Check the download (optional):** the release also has a `SHA256SUMS` file with the checksum of the APK.
 
-## What's new in 1.0.0
+## What's new in 1.1.0
 
-The first public release. See the [CHANGELOG](CHANGELOG.md).
+Almost everything you see has been rebuilt. See the [CHANGELOG](CHANGELOG.md) for the full list.
 
-- Metals look like what they are: steel, dark steel, gold and brass each have their own finish, and Legendary gold shines even in a dark crypt.
-- A female hero is easy to tell apart from a male one, also in heavy armour.
-- Every skill has its own effects, and enemies light up when you hit them.
-- Nights are moonlit instead of black, windows and street lamps glow, and leaves fall in the forest.
-- Lake shores go from wet mud to gravel to grass, and sand drifts against the desert cliffs.
-- Sharper picture and smoother play on phones.
+- **New heroes:** natural bodies, faces and hands, and clothes and armour that fit each class.
+- **New monsters and bosses:** real skeletons, bandits in rags, a new wolf, ghosts and trolls, a winged Demon Lord and a new Skeleton King and Shadow King.
+- **A living village:** seven townsfolk dressed for their trade, houses with real walls, a proper campfire, signs, pennants and lanterns.
+- **Richer dungeons:** paved floors, columns, altars, hanging lights, and vaults and arenas you know at first sight.
+- **Better light and nature:** shade you can see into, trees with depth, denser meadows and living water.
+- **New spell effects:** every element has its own look, and you can see your enemies through them.
+- **Fixes:** the dotted pattern on trees and walls in front of the hero is gone, and the specks around spells too.
+- **Faster start** on the low graphics setting in our tests, and changing gear no longer makes the game stop for a moment.
 
 ## Privacy
 
@@ -142,7 +144,7 @@ Shadow Depths collects nothing and sends nothing. The app does not have internet
 
 ## Credits
 
-The 3D world uses free CC0 textures from [Poly Haven](https://polyhaven.com) and CC0 models by [Kay Lousberg (KayKit)](https://kaylousberg.com). It is drawn with [three.js](https://threejs.org). The full list is in [NOTICE.md](NOTICE.md).
+The 3D world uses free CC0 textures from [Poly Haven](https://polyhaven.com), CC0 models by [Kay Lousberg (KayKit)](https://kaylousberg.com) and CC0 bodies from [MakeHuman](https://github.com/makehumancommunity/makehuman). It is drawn with [three.js](https://threejs.org). The full list is in [NOTICE.md](NOTICE.md).
 
 ## License
 
