@@ -1,5 +1,41 @@
 # Changelog
 
+## 1.3.2 – 2026-12-25
+
+Versions 1.2.0 to 1.3.1 were test builds. Everything from them is in this release. Your heroes and their progress are kept.
+
+### The Frozen Reach
+- A new region that opens after the Shadow King: three snowfields under the open sky and three of the Rime Halls under the ice.
+- New monsters, among them the Snow Stalker, the Rime Guard and the Hoar Witch, and two bosses: Hoarback and the Winter Queen.
+- Three new quests.
+
+### After the story
+- The Rift Gate in the village leads into endless rifts of rising level, each with its own guardian.
+- Three harder difficulties: Grim, Dread and Abyssal, with better loot and new kinds of champion.
+- Item sets for every class that change how its skills play.
+- Five kinds of gem in five grades to set in your gear. Three of one grade make one of the next.
+- Mastery points that keep your hero growing.
+
+### Surprises
+- Deeds with rewards, a codex of monsters and relics, and a bounty board at the elder.
+- Treasure thieves, secret rooms, buried caches and a wandering peddler.
+- Kill streaks, and the next goal on screen, which can be turned off.
+
+### Movement
+- A jump button. The hero also hops over low obstacles instead of stopping at them.
+- Quicker starts, stops and turns, and a steadier camera.
+- Up to 120 fps on screens that can, chosen under "Motion" in the settings. The game goes back to 60 when the graphics need the power.
+- An even 60 fps on screens of 90 and 165 Hz, where the phone allows it.
+
+### Graphics
+- A new 3D quality level, ultra, for powerful phones: finer grass, relief in stone and snow, light in the air around fires, water that mirrors, and richer skin, cloth and metal.
+- Ultra turns itself down if the game runs slowly.
+- New troll and Sand Pharaoh.
+
+### Loading and foldable phones
+- Shorter loading, above all for a new hero, in our tests.
+- Opening or closing a foldable phone should no longer send you back to the title screen.
+
 ## 1.1.1 – 2026-12-23
 
 ### Fixes

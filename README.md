@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img alt="Version 1.1.1" src="https://img.shields.io/badge/version-1.1.1-b8862f">
+  <img alt="Version 1.3.2" src="https://img.shields.io/badge/version-1.3.2-b8862f">
   <img alt="Android 8.0 or later" src="https://img.shields.io/badge/Android-8.0%2B-3ddc84">
   <img alt="Works offline" src="https://img.shields.io/badge/internet-not%20needed-0f7b0f">
   <img alt="No ads, no in-app purchases" src="https://img.shields.io/badge/ads-none-0f7b0f">
@@ -27,15 +27,16 @@ Shadow Depths (*Skyggernes Dyb* in Danish) is a top-down action RPG in the spiri
 - **Play four classes:** Knight, Barbarian, Assassin and Sorceress, each as a man or a woman, with up to six heroes saved side by side.
 - **Grow your hero:** every class has its own skill tree with active skills and passive bonuses. Put four skills on your action bar.
 - **Find loot:** gear comes as Normal, Magic, Rare, Epic, Legendary or Mythic. What you put on shows on your hero, in the game and in the paper doll.
-- **Explore a big world:** a village, forests and lakes, bandit camps, crypts, caves, a desert with oases, and hell. Day turns to night, and it rains now and then.
-- **Fight bosses:** the Skeleton King, the Sand Pharaoh, the Demon Lord, the Shadow King and named champions.
+- **Explore a big world:** a village, forests and lakes, bandit camps, crypts, caves, a desert with oases, a frozen north, and hell. Day turns to night, and it rains now and then.
+- **Fight bosses:** the Skeleton King, the Sand Pharaoh, the Demon Lord, the Shadow King, the Winter Queen and named champions.
 - **Visit the village:** trade at the merchant, upgrade gear at the smith, take quests from the elder and keep spare items in your stash.
+- **Keep going after the story:** endless rifts, harder difficulties, item sets, gems, bounties and deeds. Nothing is lost by taking a break.
 - **Watch out for traps, cursed chests and arenas** deep in the dungeons.
-- **Play it your way:** a brightness slider, three graphics quality levels, and controls in portrait or landscape.
+- **Play it your way:** a brightness setting, three graphics quality levels up to Ultra, and up to 120 fps on fast screens.
 
 ## A world in 3D
 
-Everything is real 3D: houses, trees, armour, weapons, spells and light. In the game you look down on your hero, and you can tilt and zoom the camera.
+These pictures are taken on the Ultra graphics setting. Everything is real 3D: houses, trees, armour, weapons, spells and light. In the game you look down on your hero, and you can tilt and zoom the camera.
 
 <table>
   <tr>
@@ -47,7 +48,7 @@ Everything is real 3D: houses, trees, armour, weapons, spells and light. In the 
     <td align="center">Barbarian: War Cry</td>
   </tr>
   <tr>
-    <td><img src="docs/images/3d-crypt.jpg" alt="The crypt hall with columns, banners and skeletons"></td>
+    <td><img src="docs/images/3d-crypt.jpg" alt="The Skeleton King raises his sword over the hero in a torchlit crypt"></td>
     <td><img src="docs/images/3d-demon-lord.jpg" alt="The winged Demon Lord on cracked lava ground"></td>
   </tr>
   <tr>
@@ -63,7 +64,7 @@ Everything is real 3D: houses, trees, armour, weapons, spells and light. In the 
     <td align="center">A bandit camp</td>
   </tr>
   <tr>
-    <td><img src="docs/images/3d-village-night.jpg" alt="The village at night with a campfire and lit windows"></td>
+    <td><img src="docs/images/3d-village-night.jpg" alt="The village at night with a campfire, lit windows and townsfolk"></td>
     <td><img src="docs/images/3d-lake.jpg" alt="A wooden bridge over a forest lake, with a boss waiting at the end"></td>
   </tr>
   <tr>
@@ -71,12 +72,20 @@ Everything is real 3D: houses, trees, armour, weapons, spells and light. In the 
     <td align="center">The lake</td>
   </tr>
   <tr>
-    <td><img src="docs/images/3d-desert.jpg" alt="A mummy, a giant scorpion and a djinn attack the hero below a red cliff"></td>
+    <td><img src="docs/images/3d-desert.jpg" alt="A mummy, a giant scorpion and other monsters attack the hero below a sandstone cliff"></td>
     <td><img src="docs/images/3d-hell.jpg" alt="A sorceress casting a ring of fire in hell"></td>
   </tr>
   <tr>
     <td align="center">The desert</td>
     <td align="center">Hell</td>
+  </tr>
+  <tr>
+    <td><img src="docs/images/3d-snowfield.jpg" alt="The hero faces an ice golem, a rime guard and a hoar witch on a snowfield"></td>
+    <td><img src="docs/images/3d-ice-hall.jpg" alt="The towering Winter Queen fights the hero in an icy hall"></td>
+  </tr>
+  <tr>
+    <td align="center">The Frozen Reach</td>
+    <td align="center">The Winter Queen's hall</td>
   </tr>
 </table>
 
@@ -115,17 +124,28 @@ The game's own camera looks down on your hero.
 
 ## Install
 
-1. On your Android phone, open the [latest release](../../releases/latest) and download **ShadowDepths-1.1.1.apk**.
+1. On your Android phone, open the [latest release](../../releases/latest) and download **ShadowDepths-1.3.2.apk**.
 2. Open the file. If Android asks, allow your browser or file manager to install unknown apps.
 3. Start **Shadow Depths** from your home screen.
 
 To update, install the new APK over the old one. Your heroes are kept.
 
-You need Android 8.0 or later. A phone from the last few years runs the game smoothly. On an older phone, choose a lower graphics quality in the settings.
+You need Android 8.0 or later. A phone from the last few years runs the game smoothly. On an older phone, choose battery saver under **3D quality** in the settings. On a powerful phone, try **ultra**.
 
 **Check the download (optional):** the release also has a `SHA256SUMS` file with the checksum of the APK.
 
-## What's new in 1.1.1
+## What's new in 1.3.2
+
+- **A new region, the Frozen Reach:** three snowfields and three halls under the ice, with new monsters, three new quests and two bosses, Hoarback and the Winter Queen. It opens after the Shadow King.
+- **More to do after the story:** endless rifts, three harder difficulties, item sets, gems to set in your gear, and mastery points to keep growing.
+- **Surprises along the way:** deeds, a bounty board, a codex, treasure thieves, secret rooms and a wandering peddler.
+- **Jump:** there is a jump button, and your hero hops over low stones and logs on the way instead of stopping.
+- **Livelier movement:** quicker starts, stops and turns, and up to 120 fps on phones with a fast screen.
+- **Ultra graphics** for powerful phones: deeper stone and snow, light in the air, water that mirrors and more detailed heroes.
+- **Faster start** in our tests, above all for a new hero.
+- **Foldables:** opening or closing the phone should no longer send you back to the title screen.
+
+### New in 1.1.1
 
 - **Fixed:** a new hero could start in the old flat view from above, although the settings said 3D. You now see a loading screen until the 3D world is ready.
 - If 3D cannot start, the game tries again with lighter graphics, and the settings tell you why.
