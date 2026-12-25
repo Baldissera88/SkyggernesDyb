@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img alt="Version 1.3.2" src="https://img.shields.io/badge/version-1.3.2-b8862f">
+  <img alt="Version 1.4.0" src="https://img.shields.io/badge/version-1.4.0-b8862f">
   <img alt="Android 8.0 or later" src="https://img.shields.io/badge/Android-8.0%2B-3ddc84">
   <img alt="Works offline" src="https://img.shields.io/badge/internet-not%20needed-0f7b0f">
   <img alt="No ads, no in-app purchases" src="https://img.shields.io/badge/ads-none-0f7b0f">
@@ -93,7 +93,7 @@ These pictures are taken on the Ultra graphics setting. Everything is real 3D: h
 
 Four classes, each as a man or a woman. What you find and put on shows on your hero.
 
-![Portraits of the knight, barbarian, assassin and sorceress, men above and women below](docs/images/heroes.jpg)
+![The knight, barbarian, assassin and sorceress in the village at dusk, men above and women below](docs/images/heroes.jpg)
 
 ## As you play it
 
@@ -124,7 +124,7 @@ The game's own camera looks down on your hero.
 
 ## Install
 
-1. On your Android phone, open the [latest release](../../releases/latest) and download **ShadowDepths-1.3.2.apk**.
+1. On your Android phone, open the [latest release](../../releases/latest) and download **ShadowDepths-1.4.0.apk**.
 2. Open the file. If Android asks, allow your browser or file manager to install unknown apps.
 3. Start **Shadow Depths** from your home screen.
 
@@ -134,14 +134,14 @@ You need Android 8.0 or later. A phone from the last few years runs the game smo
 
 **Check the download (optional):** the release also has a `SHA256SUMS` file with the checksum of the APK.
 
-## What's new in 1.3.2
+## What's new in 1.4.0
 
 - **A new region, the Frozen Reach:** three snowfields and three halls under the ice, with new monsters, three new quests and two bosses, Hoarback and the Winter Queen. It opens after the Shadow King.
 - **More to do after the story:** endless rifts, three harder difficulties, item sets, gems to set in your gear, and mastery points to keep growing.
 - **Surprises along the way:** deeds, a bounty board, a codex, treasure thieves, secret rooms and a wandering peddler.
 - **Jump:** there is a jump button, and your hero hops over low stones and logs on the way instead of stopping.
 - **Livelier movement:** quicker starts, stops and turns, and up to 120 fps on phones with a fast screen.
-- **Ultra graphics** for powerful phones: deeper stone and snow, light in the air, water that mirrors and more detailed heroes.
+- **Ultra graphics** for powerful phones: deeper stone and snow, light in the air, water that mirrors, cracked lava, layered desert cliffs, and heroes with finer faces, hair and trim.
 - **Faster start** in our tests, above all for a new hero.
 - **Foldables:** opening or closing the phone should no longer send you back to the title screen.
 

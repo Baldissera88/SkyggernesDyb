@@ -1,8 +1,8 @@
 # Changelog
 
-## 1.3.2 – 2026-12-25
+## 1.4.0 – 2026-12-25
 
-Versions 1.2.0 to 1.3.1 were test builds. Everything from them is in this release. Your heroes and their progress are kept.
+Versions 1.2.0 to 1.3.2 were test builds. Everything from them is in this release. Your heroes and their progress are kept.
 
 ### The Frozen Reach
 - A new region that opens after the Shadow King: three snowfields under the open sky and three of the Rime Halls under the ice.
@@ -30,6 +30,10 @@ Versions 1.2.0 to 1.3.1 were test builds. Everything from them is in this releas
 ### Graphics
 - A new 3D quality level, ultra, for powerful phones: finer grass, relief in stone and snow, light in the air around fires, water that mirrors, and richer skin, cloth and metal.
 - Ultra turns itself down if the game runs slowly.
+- Heroes and townsfolk have finer faces on ultra, hair in strands, stitched leather, beaded trim and folds in their clothes.
+- Hell has cracked lava between the rooms instead of yellow specks, and natural cracks in the walls.
+- The desert has layered sandstone cliffs and golden sand, and its statues look like stone.
+- Lakes have clear shallows, small waves and foam along the shore. Snow lies on the walls of the ice halls.
 - New troll and Sand Pharaoh.
 
 ### Loading and foldable phones
