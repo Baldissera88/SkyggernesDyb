@@ -1,17 +1,20 @@
-**Shadow Depths 1.1.1** fixes 3D for new heroes and improves faces and monsters.
+**Shadow Depths 1.3.2** adds a frozen region, much more to do after the story, a jump button and Ultra graphics.
 
 ### Install or update
-1. Download **ShadowDepths-1.1.1.apk** below on your Android phone (Android 8.0 or later).
+1. Download **ShadowDepths-1.3.2.apk** below on your Android phone (Android 8.0 or later).
 2. Open the file. If Android asks, allow your browser or file manager to install unknown apps.
 3. Install it over the old version. Your heroes are kept.
 
 ### What's new
-- Fixed: a new hero could start in the old flat view from above, although the settings said 3D. You now see a loading screen until the 3D world is ready.
-- If 3D cannot start, the game tries again with lighter graphics, and the settings tell you why.
-- Softer faces with eyebrows and cleaner beards, and new portraits in the menus.
-- Rebuilt trolls, brutes and Sand Pharaoh, and goblins you can tell apart from above.
-- Better movement for goblins, bandits and fallen enemies.
+- **A new region, the Frozen Reach:** three snowfields and three halls under the ice, with new monsters, three new quests and two bosses, Hoarback and the Winter Queen. It opens after the Shadow King.
+- **More to do after the story:** endless rifts, three harder difficulties, item sets, gems to set in your gear, and mastery points to keep growing.
+- **Surprises along the way:** deeds, a bounty board, a codex, treasure thieves, secret rooms and a wandering peddler.
+- **Jump:** there is a jump button, and your hero hops over low stones and logs on the way instead of stopping.
+- **Livelier movement:** quicker starts, stops and turns, and up to 120 fps on phones with a fast screen.
+- **Ultra graphics** for powerful phones: deeper stone and snow, light in the air, water that mirrors and more detailed heroes.
+- **Faster start** in our tests, above all for a new hero.
+- **Foldables:** opening or closing the phone should no longer send you back to the title screen.
 
-New here? Version 1.1.0 rebuilt almost everything you see. Read more in the [README](https://github.com/Baldissera88/SkyggernesDyb#readme) and the [CHANGELOG](https://github.com/Baldissera88/SkyggernesDyb/blob/main/CHANGELOG.md).
+Read more in the [README](https://github.com/Baldissera88/SkyggernesDyb#readme) and the [CHANGELOG](https://github.com/Baldissera88/SkyggernesDyb/blob/main/CHANGELOG.md).
 
 `SHA256SUMS` has the checksum of the APK.
