@@ -13,6 +13,6 @@
 - **Heroes up close:** better hands, beards and fur, and new portraits in the menus.
 - **Speed readout:** a new setting shows how fast the game runs on your phone.
 
-Read more in the [README](https://github.com/Baldissera88/SkyggernesDyb#readme) and the [CHANGELOG](https://github.com/Baldissera88/SkyggernesDyb/blob/main/CHANGELOG.md).
+Read more in the [README](https://github.com/Baldissera88/ShadowDepths#readme) and the [CHANGELOG](https://github.com/Baldissera88/ShadowDepths/blob/main/CHANGELOG.md).
 
 `SHA256SUMS` has the checksum of the APK.
