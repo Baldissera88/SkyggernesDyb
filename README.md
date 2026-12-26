@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img alt="Version 1.4.0" src="https://img.shields.io/badge/version-1.4.0-b8862f">
+  <img alt="Version 1.6.0" src="https://img.shields.io/badge/version-1.6.0-b8862f">
   <img alt="Android 8.0 or later" src="https://img.shields.io/badge/Android-8.0%2B-3ddc84">
   <img alt="Works offline" src="https://img.shields.io/badge/internet-not%20needed-0f7b0f">
   <img alt="No ads, no in-app purchases" src="https://img.shields.io/badge/ads-none-0f7b0f">
@@ -124,7 +124,7 @@ The game's own camera looks down on your hero.
 
 ## Install
 
-1. On your Android phone, open the [latest release](../../releases/latest) and download **ShadowDepths-1.4.0.apk**.
+1. On your Android phone, open the [latest release](../../releases/latest) and download **ShadowDepths-1.6.0.apk**.
 2. Open the file. If Android asks, allow your browser or file manager to install unknown apps.
 3. Start **Shadow Depths** from your home screen.
 
@@ -134,7 +134,16 @@ You need Android 8.0 or later. A phone from the last few years runs the game smo
 
 **Check the download (optional):** the release also has a `SHA256SUMS` file with the checksum of the APK.
 
-## What's new in 1.4.0
+## What's new in 1.6.0
+
+- **Smoother play:** the forest and village are much lighter to draw with the camera low behind your hero, and the game no longer gets stuck at 30 or 60 fps. It works its way back up to 120, or 90 on a 90 Hz screen, when your phone can.
+- **New colours everywhere:** golden sunlight, fresh greens, blue skies and deeper shadows, and a palette of its own for every region.
+- **A livelier land:** trees with full crowns, flowers, ivy and mossy roofs, puddles in the rain, and a rebuilt bandit camp and ruined tower.
+- **Finer monsters:** new skeletons, wolves, spiders and mummies, see-through ghosts and slimes with bubbles, and sculpted bodies on Ultra. Snow monsters stand out better against the snow.
+- **Heroes up close:** better hands, beards and fur, and new portraits in the menus.
+- **Speed readout:** a new setting shows how fast the game runs on your phone.
+
+### New in 1.4.0
 
 - **A new region, the Frozen Reach:** three snowfields and three halls under the ice, with new monsters, three new quests and two bosses, Hoarback and the Winter Queen. It opens after the Shadow King.
 - **More to do after the story:** endless rifts, three harder difficulties, item sets, gems to set in your gear, and mastery points to keep growing.

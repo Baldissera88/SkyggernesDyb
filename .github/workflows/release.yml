@@ -7,7 +7,7 @@ on:
     inputs:
       version:
         description: Version to publish, as in the APK's file name
-        default: 1.4.0
+        default: 1.6.0
         required: true
   push:
     tags: ['v*']

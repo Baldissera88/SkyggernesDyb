@@ -1,5 +1,36 @@
 # Changelog
 
+## 1.6.0 – 2026-12-26
+
+Versions 1.5.0 and 1.5.1 were test builds. Everything from them is in this release. Your heroes and their progress are kept.
+
+### Speed
+- With the camera low behind the hero, the forest and the village have less than half as many triangles to draw as before.
+- The game could settle at 30 or 60 fps and stay there, because a phone that saves power looks busy. It now tries again by itself, and brings effects it had turned off back too.
+- Screens that run at 90 Hz get 90 fps where the phone can.
+- When the phone is pressed, the sharpness of the 3D picture gives way before effects and frame rate do. Texts and buttons stay sharp.
+- Monsters out of sight take less work.
+- A new setting, "Speed readout", shows the frame rate and what the game has turned down.
+
+### Colours and light
+- New colours for every region: golden sun, fresher greens and deeper shadows outdoors, and calmer light in the crypts and caves.
+- Darker, bluer nights with warm windows and fires.
+- Rain looks like rain: grey light, puddles and wet stone, and no sun glittering in the lake.
+- Heroes and monsters are easier to see in the shade and against the snow.
+
+### Places
+- Trees have full crowns and branches, also when you stand among them.
+- Flowers, moss, ivy and fallen leaves around the village, and new thatched roofs.
+- The bandit camp and the ruined watchtower are rebuilt.
+- Crates and casks look as large as the space they block.
+
+### Monsters and heroes
+- New skeletons, wolves, spiders and mummies.
+- Ghosts are one soft, see-through shape. Slimes have depth and bubbles on powerful phones.
+- Bandits are easier to tell apart by outline and colour.
+- Sculpted bodies with painted skin for the monsters on ultra.
+- Better hands, beards and fur on the heroes, and new portraits in the menus.
+
 ## 1.4.0 – 2026-12-25
 
 Versions 1.2.0 to 1.3.2 were test builds. Everything from them is in this release. Your heroes and their progress are kept.
